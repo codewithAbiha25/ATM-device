@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    var correctPin = "1234";
+var balance = 5000;
+
+alert("Welcome to Simple ATM ");
+
+// PIN check
+var userPin = prompt("Enter your PIN:");
+
+if (userPin == correctPin) {
+
+    alert("PIN Correct ");
+
+    var option = prompt(
+        "Select Option:\n" +
+        "1. Check Balance\n" +
+        "2. Withdraw Money\n" +
+        "3. Exit"
+    );
+
+    if (option == "1") {
+
+        alert("Your Balance is Rs " + balance);
+
+    } 
+    else if (option == "2") {
+
+        var amount = prompt("Enter amount to withdraw:");
+        amount = parseInt(amount);
+
+        if (amount <= balance && amount > 0) {
+
+            balance = balance - amount;
+
+            alert("Withdrawal Successful ");
+            alert("Remaining Balance: Rs " + balance);
+
+        } else {
+
+            alert("Invalid amount or Insufficient Balance ");
+        }
+
+    } 
+    else if (option == "3") {
+
+        alert("Thank you for using ATM 👋");
+
+    } 
+    else {
+        alert("Invalid Option ");
+    }
+
+} else {
+    alert("Wrong PIN  Access Denied");
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+    
+</body>
+</html>
